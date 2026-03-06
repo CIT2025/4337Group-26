@@ -7,4 +7,9 @@ namespace Group4337
         public MainWindow()
             => InitializeComponent();
     }
+    private void AuthorButton_Click(object sender, RoutedEventArgs e)
+    {
+        var window = new _4337_Ivanov();
+        window.Show();
+    }
 }
