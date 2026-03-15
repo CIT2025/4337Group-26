@@ -1,10 +1,12 @@
-﻿using ClosedXML.Excel;
-using System.Data;
-using Microsoft.Win32;
-using System;
+﻿using System;
 using System.Collections.Generic;
+using System.Data;
+using System.IO;
 using System.Linq;
 using System.Windows;
+using ClosedXML.Excel;
+using Microsoft.Win32;
+using Newtonsoft.Json;
 
 namespace Group4337
 {
@@ -121,6 +123,34 @@ namespace Group4337
             dt.Rows.Add(10, "ORD-010", DateTime.Parse("2025-01-19"), "CL-105", "Консультация", "Отменён");
 
             return dt;
+        }
+
+        private List<Order> ordersData = new List<Order>();
+
+        private void BtnImportJson_Click(object sender, RoutedEventArgs e)
+        {
+            OpenFileDialog openFileDialog = new OpenFileDialog
+            {
+                Filter = "JSON files|*.json",
+                FileName = "2.json"
+            };
+
+            if (openFileDialog.ShowDialog() == true)
+            {
+                try
+                {
+                    string json = File.ReadAllText(openFileDialog.FileName);
+                    ordersData = JsonConvert.DeserializeObject<List<Order>>(json) ?? new List<Order>();
+
+                    MessageBox.Show($"Импортировано записей: {ordersData.Count}", "Успех",
+                        MessageBoxButton.OK, MessageBoxImage.Information);
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show($"Ошибка импорта: {ex.Message}", "Ошибка",
+                        MessageBoxButton.OK, MessageBoxImage.Error);
+                }
+            }
         }
     }
 }

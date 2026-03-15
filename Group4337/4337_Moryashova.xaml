@@ -22,6 +22,17 @@
                     Margin="5,0" 
                     Width="150"/>
         </StackPanel>
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Orientation="Horizontal">
+            <Button Content="Импорт JSON данных" 
+            Click="BtnImportJson_Click" 
+            Margin="10" 
+            Width="160"/>
+
+            <Button Content="Экспорт в Word" 
+            Click="BtnExportWord_Click" 
+            Margin="10" 
+            Width="160"/>
+        </StackPanel>
 
     </StackPanel>
 </Window>
