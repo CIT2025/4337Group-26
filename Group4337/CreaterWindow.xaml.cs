@@ -50,10 +50,8 @@ namespace Group4337
                                 Human c = new Human();
 
                                 c.FIO = sheet.Cells[row, 1].Text;
-
-                                int code;
-                                int.TryParse(sheet.Cells[row, 2].Text, out code);
-                                c.ClientCode = code;
+                                var val = sheet.Cells[row, 2].Value;
+                                c.ClientCode = val != null ? Convert.ToInt32(val) : 0;
                                 c.BirthDate = sheet.Cells[row, 3].GetValue<DateTime>();
                                 c.Index = sheet.Cells[row, 4].Text;
                                 c.City = sheet.Cells[row, 5].Text;
@@ -88,7 +86,64 @@ namespace Group4337
 
         private void ExportDataButton_Click(object sender, RoutedEventArgs e)
         {
-            
+            try
+            {
+                List<Human> clients = new List<Human>();
+
+                using (var db = new AppDbContext())
+                {
+                    if (db.Database.CanConnect())
+                    {
+                        clients = db.Humans.ToList();
+                    }
+                }
+
+                if (clients.Count == 0)
+                {
+                    MessageBox.Show("Нет данных для экспорта. Сначала сделайте импорт.");
+                    return;
+                }
+
+                var groups = clients.GroupBy(c => c.Street).ToList();
+
+                string fileName = "People_" + DateTime.Now.ToString("yyyyMMdd_HHmmss") + ".xlsx";
+                string filePath = System.IO.Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Desktop), fileName);
+
+                using (var workbook = new XLWorkbook())
+                {
+                    foreach (var group in groups)
+                    {
+                        string sheetName = string.IsNullOrEmpty(group.Key) ? "Без улицы" : group.Key;
+                        if (sheetName.Length > 31) sheetName = sheetName.Substring(0, 31);
+
+                        var worksheet = workbook.Worksheets.Add(sheetName);
+
+                        worksheet.Cell(1, 1).Value = "Код клиента";
+                        worksheet.Cell(1, 2).Value = "ФИО";
+                        worksheet.Cell(1, 3).Value = "Email";
+                        worksheet.Range("A1:C1").Style.Font.Bold = true;
+
+                        int row = 2;
+                        foreach (var client in group.OrderBy(c => c.FIO))
+                        {
+                            worksheet.Cell(row, 1).Value = client.ClientCode;
+                            worksheet.Cell(row, 2).Value = client.FIO;
+                            worksheet.Cell(row, 3).Value = client.Email;
+                            row++;
+                        }
+
+                        worksheet.Columns().AdjustToContents();
+                    }
+
+                    workbook.SaveAs(filePath);
+                }
+
+                MessageBox.Show($"Экспорт выполнен успешно!");
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Ошибка: {ex.Message}");
+            }
         }
     }
 }
