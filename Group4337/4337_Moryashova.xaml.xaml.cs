@@ -7,6 +7,7 @@ using System.Windows;
 using ClosedXML.Excel;
 using Microsoft.Win32;
 using Newtonsoft.Json;
+using Xceed.Words.NET;
 
 namespace Group4337
 {
@@ -150,6 +151,78 @@ namespace Group4337
                     MessageBox.Show($"Ошибка импорта: {ex.Message}", "Ошибка",
                         MessageBoxButton.OK, MessageBoxImage.Error);
                 }
+            }
+        }
+        private void BtnExportWord_Click(object sender, RoutedEventArgs e)
+        {
+            if (ordersData == null || ordersData.Count == 0)
+            {
+                MessageBox.Show("Сначала импортируйте данные!", "Предупреждение");
+                return;
+            }
+
+            try
+            {
+                
+                SaveFileDialog saveFileDialog = new SaveFileDialog
+                {
+                    Filter = "Word files|*.docx",
+                    FileName = "Export_ByStatus.docx",
+                    DefaultExt = ".docx",
+                    AddExtension = true
+                };
+
+                if (saveFileDialog.ShowDialog() != true)
+                {
+                    
+                    return;
+                }
+
+                string filePath = saveFileDialog.FileName; 
+
+                var grouped = ordersData.GroupBy(o => o.Status).ToList();
+
+                using (var doc = DocX.Create(filePath))  
+                {
+                    for (int i = 0; i < grouped.Count; i++)
+                    {
+                        var group = grouped[i];
+
+                        doc.InsertParagraph($"Статус: {group.Key}");
+
+                        var table = doc.AddTable(group.Count() + 1, 5);
+
+                        table.Rows[0].Cells[0].Paragraphs[0].Append("Id");
+                        table.Rows[0].Cells[1].Paragraphs[0].Append("Код заказа");
+                        table.Rows[0].Cells[2].Paragraphs[0].Append("Дата создания");
+                        table.Rows[0].Cells[3].Paragraphs[0].Append("Код клиента");
+                        table.Rows[0].Cells[4].Paragraphs[0].Append("Услуги");
+
+                        int row = 1;
+                        foreach (var order in group)
+                        {
+                            table.Rows[row].Cells[0].Paragraphs[0].Append(order.Id.ToString());
+                            table.Rows[row].Cells[1].Paragraphs[0].Append(order.OrderCode ?? "");
+                            table.Rows[row].Cells[2].Paragraphs[0].Append(order.CreateDate.ToShortDateString());
+                            table.Rows[row].Cells[3].Paragraphs[0].Append(order.ClientCode ?? "");
+                            table.Rows[row].Cells[4].Paragraphs[0].Append(order.Services ?? "");
+                            row++;
+                        }
+
+                        if (i < grouped.Count - 1)
+                        {
+                            doc.InsertParagraph();
+                        }
+                    }
+
+                    doc.Save();
+                }
+
+                MessageBox.Show($"Экспорт завершён!\nФайл сохранён:\n{filePath}", "Успех");
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Ошибка: {ex.Message}", "Ошибка");
             }
         }
     }
