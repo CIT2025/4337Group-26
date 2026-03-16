@@ -50,8 +50,7 @@ namespace Group4337
                                 Human c = new Human();
 
                                 c.FIO = sheet.Cells[row, 1].Text;
-                                var val = sheet.Cells[row, 2].Value;
-                                c.ClientCode = val != null ? Convert.ToInt32(val) : 0;
+                                c.ClientCode = sheet.Cells[row, 2].GetValue<int>();
                                 c.BirthDate = sheet.Cells[row, 3].GetValue<DateTime>();
                                 c.Index = sheet.Cells[row, 4].Text;
                                 c.City = sheet.Cells[row, 5].Text;
@@ -126,7 +125,7 @@ namespace Group4337
                         int row = 2;
                         foreach (var client in group.OrderBy(c => c.FIO))
                         {
-                            worksheet.Cell(row, 1).Value = client.ClientCode;
+                            worksheet.Cell(row, 1).Value = client.ClientCode.ToString();
                             worksheet.Cell(row, 2).Value = client.FIO;
                             worksheet.Cell(row, 3).Value = client.Email;
                             row++;
