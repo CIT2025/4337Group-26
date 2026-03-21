@@ -12,11 +12,11 @@ namespace Group4337
         public string FIO { get; set; } = "";
         public int ClientCode { get; set; }
         public DateTime BirthDate { get; set; }
-        public string Index { get; set; } = "";
+        public int Index { get; set; } 
         public string City { get; set; } = "";
         public string Street { get; set; } = "";
-        public string House { get; set; } = "";
-        public string Apartment { get; set; } = "";
+        public int House { get; set; } 
+        public int Apartment { get; set; } 
         public string Email { get; set; } = "";
     }
 }

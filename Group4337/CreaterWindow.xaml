@@ -46,14 +46,14 @@
                     FontWeight="Bold"
                     Background="Black"
                     Margin="0 0 30 0"
-                    Click="ImportDataButton_Click"/>
+                    Click="ImportJsonDataButton_Click"/>
             <Button Content="Экспорт в Word"
                     Width="200" 
                     Height="30"
                     Foreground="White"
                     FontWeight="Bold"
                     Background="Black"
-                    Click="ExportDataButton_Click"/>
+                    Click="ExportDataWordButton_Click"/>
         </StackPanel>
     </Grid>
 </Window>
