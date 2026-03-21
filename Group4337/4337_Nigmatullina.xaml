@@ -14,7 +14,13 @@
                 <TextBlock Text="Возраст: 18 лет" FontSize="14"/>
                 <TextBlock Text="Группа: 4337" FontSize="14"/>
             </StackPanel>
-            <Button Content="Закрыть окно" Click="CloseButton_Click" Background="#FFFF04B0"/>
+           
+            <StackPanel Orientation="Horizontal">
+                <Button x:Name="Import" Content="Импорт" Width="300" Margin="10" Background="#FFFF04B0" Click="Import_Click" ></Button>
+                <Button x:Name="Export" Content="Экспорт" Width="300" Margin="10" Background="#FFFF04B0" Click="Export_Click"></Button>
+            </StackPanel>
+        <Button Content="Закрыть окно" Click="CloseButton_Click" Background="#FFFF04B0"/>
         </StackPanel>
+
     </Grid>
 </Window>
