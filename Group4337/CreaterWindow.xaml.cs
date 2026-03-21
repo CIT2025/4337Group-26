@@ -74,7 +74,7 @@ namespace Group4337
                         db.SaveChanges();
                     }
 
-                    MessageBox.Show($"Загружено {humans.Count} записей");
+                    MessageBox.Show($"Импорт выполнен успешно!");
                 }
             }
             catch (Exception ex)

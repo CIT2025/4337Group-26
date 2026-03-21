@@ -10,6 +10,7 @@
         <Grid.RowDefinitions>
             <RowDefinition Height="*"/>
             <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
         </Grid.RowDefinitions>
 
         <TextBlock Grid.Row="0"
@@ -19,7 +20,7 @@
                    TextAlignment="Center"
                    VerticalAlignment="Center"/>
 
-        <StackPanel Grid.Row="1" Orientation="Horizontal" HorizontalAlignment="Center">
+        <StackPanel Grid.Row="1" Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Bottom" Margin="20">
             <Button Content="Импорт данных"
                     Width="200" 
                     Height="30"
@@ -29,6 +30,24 @@
                     Margin="0 0 30 0"
                     Click="ImportDataButton_Click"/>
             <Button Content="Экспорт в Excel"
+                    Width="200" 
+                    Height="30"
+                    Foreground="White"
+                    FontWeight="Bold"
+                    Background="Black"
+                    Click="ExportDataButton_Click"/>
+        </StackPanel>
+        
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Top" Margin="20">
+            <Button Content="Импорт JSON данных"
+                    Width="200" 
+                    Height="30"
+                    Foreground="White"
+                    FontWeight="Bold"
+                    Background="Black"
+                    Margin="0 0 30 0"
+                    Click="ImportDataButton_Click"/>
+            <Button Content="Экспорт в Word"
                     Width="200" 
                     Height="30"
                     Foreground="White"
