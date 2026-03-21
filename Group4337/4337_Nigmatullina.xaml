@@ -16,10 +16,14 @@
             </StackPanel>
            
             <StackPanel Orientation="Horizontal">
-                <Button x:Name="Import" Content="Импорт" Width="300" Margin="10" Background="#FFFF04B0" Click="Import_Click" ></Button>
-                <Button x:Name="Export" Content="Экспорт" Width="300" Margin="10" Background="#FFFF04B0" Click="Export_Click"></Button>
+                <Button x:Name="Import" Content="Импорт данных" Width="300" Margin="10" Background="#FFFF04B0" Click="Import_Click" ></Button>
+                <Button x:Name="Export" Content="Экспорт в excel" Width="300" Margin="10" Background="#FFFF04B0" Click="Export_Click"></Button>
             </StackPanel>
-        <Button Content="Закрыть окно" Click="CloseButton_Click" Background="#FFFF04B0"/>
+            <StackPanel Orientation="Horizontal">
+                <Button x:Name="Import_2" Content="Импорт JSON данных" Width="300" Margin="10" Background="#FFFF04B0" Click="Import2_Click" ></Button>
+                <Button x:Name="Export_2" Content="Экспорт в Word " Width="300" Margin="10" Background="#FFFF04B0" Click="Export2_Click"></Button>
+            </StackPanel>
+            <Button Content="Закрыть окно" Click="CloseButton_Click" Background="#FFFF04B0"/>
         </StackPanel>
 
     </Grid>
