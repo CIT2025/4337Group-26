@@ -34,26 +34,18 @@
                     <RowDefinition />
                     <RowDefinition />
                     <RowDefinition />
-                    <RowDefinition />
-                    <RowDefinition />
-                    <RowDefinition />
-                    <RowDefinition />
-                    <RowDefinition />
-                    <RowDefinition />
-                    <RowDefinition />
-                    <RowDefinition />
-                    <RowDefinition />
-                    <RowDefinition />
-                    <RowDefinition />
-                    <RowDefinition />
-                    <RowDefinition />
-                    <RowDefinition />
                 </Grid.RowDefinitions>
 
                 <!-- Места для добавления элементов управления -->
-
+                <Button Grid.Row="1" Width="100" Height="50" Content="О студенте" Click="Button_Click" />
                 <!---->
+                <Button Grid.Row="2" Width="100" Height="50" Content="Импорт Excel" Click="ImportExcel_Click"/>
 
+                <Button Grid.Row="3" Width="100" Height="50" Content="Экспорт Excel" Click="ExportExcel_Click"/>
+
+                <Button Grid.Row="4" Width="100" Height="50" Content="Импорт JSON" Click="ImportJson_Click"/>
+
+                <Button Grid.Row="5" Width="100" Height="50" Content="Экспорт Word" Click="ExportWord_Click"/>
             </Grid>
         </Grid>
     </Grid>
