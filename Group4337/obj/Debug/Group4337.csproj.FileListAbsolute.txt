@@ -1,0 +1,68 @@
+H:\Новая папка (6)\4337Group-26\4337Group-26\Group4337\bin\Debug\Group4337.exe.config
+H:\Новая папка (6)\4337Group-26\4337Group-26\Group4337\bin\Debug\Group4337.exe
+H:\Новая папка (6)\4337Group-26\4337Group-26\Group4337\bin\Debug\Group4337.pdb
+H:\Новая папка (6)\4337Group-26\4337Group-26\Group4337\bin\Debug\EntityFramework.dll
+H:\Новая папка (6)\4337Group-26\4337Group-26\Group4337\bin\Debug\EntityFramework.SqlServer.dll
+H:\Новая папка (6)\4337Group-26\4337Group-26\Group4337\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+H:\Новая папка (6)\4337Group-26\4337Group-26\Group4337\bin\Debug\System.Buffers.dll
+H:\Новая папка (6)\4337Group-26\4337Group-26\Group4337\bin\Debug\System.IO.Pipelines.dll
+H:\Новая папка (6)\4337Group-26\4337Group-26\Group4337\bin\Debug\System.Memory.dll
+H:\Новая папка (6)\4337Group-26\4337Group-26\Group4337\bin\Debug\System.Numerics.Vectors.dll
+H:\Новая папка (6)\4337Group-26\4337Group-26\Group4337\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+H:\Новая папка (6)\4337Group-26\4337Group-26\Group4337\bin\Debug\System.Text.Encodings.Web.dll
+H:\Новая папка (6)\4337Group-26\4337Group-26\Group4337\bin\Debug\System.Text.Json.dll
+H:\Новая папка (6)\4337Group-26\4337Group-26\Group4337\bin\Debug\System.Threading.Tasks.Extensions.dll
+H:\Новая папка (6)\4337Group-26\4337Group-26\Group4337\bin\Debug\EntityFramework.xml
+H:\Новая папка (6)\4337Group-26\4337Group-26\Group4337\bin\Debug\EntityFramework.SqlServer.xml
+H:\Новая папка (6)\4337Group-26\4337Group-26\Group4337\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+H:\Новая папка (6)\4337Group-26\4337Group-26\Group4337\bin\Debug\System.Buffers.xml
+H:\Новая папка (6)\4337Group-26\4337Group-26\Group4337\bin\Debug\System.IO.Pipelines.xml
+H:\Новая папка (6)\4337Group-26\4337Group-26\Group4337\bin\Debug\System.Memory.xml
+H:\Новая папка (6)\4337Group-26\4337Group-26\Group4337\bin\Debug\System.Numerics.Vectors.xml
+H:\Новая папка (6)\4337Group-26\4337Group-26\Group4337\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+H:\Новая папка (6)\4337Group-26\4337Group-26\Group4337\bin\Debug\System.Text.Encodings.Web.xml
+H:\Новая папка (6)\4337Group-26\4337Group-26\Group4337\bin\Debug\System.Text.Json.xml
+H:\Новая папка (6)\4337Group-26\4337Group-26\Group4337\bin\Debug\System.Threading.Tasks.Extensions.xml
+H:\Новая папка (6)\4337Group-26\4337Group-26\Group4337\obj\Debug\Group4337.csproj.AssemblyReference.cache
+H:\Новая папка (6)\4337Group-26\4337Group-26\Group4337\obj\Debug\Group4337.csproj.ResolveComReference.cache
+H:\Новая папка (6)\4337Group-26\4337Group-26\Group4337\obj\Debug\4337_Lunin.g.cs
+H:\Новая папка (6)\4337Group-26\4337Group-26\Group4337\obj\Debug\MainWindow.g.cs
+H:\Новая папка (6)\4337Group-26\4337Group-26\Group4337\obj\Debug\App.g.cs
+H:\Новая папка (6)\4337Group-26\4337Group-26\Group4337\obj\Debug\Group4337_Content.g.cs
+H:\Новая папка (6)\4337Group-26\4337Group-26\Group4337\obj\Debug\Group4337_MarkupCompile.cache
+H:\Новая папка (6)\4337Group-26\4337Group-26\Group4337\obj\Debug\Group4337_MarkupCompile.lref
+H:\Новая папка (6)\4337Group-26\4337Group-26\Group4337\obj\Debug\4337_Lunin.baml
+H:\Новая папка (6)\4337Group-26\4337Group-26\Group4337\obj\Debug\MainWindow.baml
+H:\Новая папка (6)\4337Group-26\4337Group-26\Group4337\obj\Debug\Group4337.g.resources
+H:\Новая папка (6)\4337Group-26\4337Group-26\Group4337\obj\Debug\Group4337.Properties.Resources.resources
+H:\Новая папка (6)\4337Group-26\4337Group-26\Group4337\obj\Debug\Group4337.csproj.GenerateResource.cache
+H:\Новая папка (6)\4337Group-26\4337Group-26\Group4337\obj\Debug\Group4337.csproj.CoreCompileInputs.cache
+H:\Новая папка (6)\4337Group-26\4337Group-26\Group4337\obj\Debug\Group4337.csproj.Up2Date
+H:\Новая папка (6)\4337Group-26\4337Group-26\Group4337\obj\Debug\Group4337.exe
+H:\Новая папка (6)\4337Group-26\4337Group-26\Group4337\obj\Debug\Group4337.pdb
+C:\Users\Ivan\Downloads\Telega Desktop\iv4337Group-26\4337Group-26\Group4337\bin\Debug\Group4337.exe.config
+C:\Users\Ivan\Downloads\Telega Desktop\iv4337Group-26\4337Group-26\Group4337\bin\Debug\Group4337.exe
+C:\Users\Ivan\Downloads\Telega Desktop\iv4337Group-26\4337Group-26\Group4337\bin\Debug\Group4337.pdb
+C:\Users\Ivan\Downloads\Telega Desktop\iv4337Group-26\4337Group-26\Group4337\bin\Debug\EntityFramework.dll
+C:\Users\Ivan\Downloads\Telega Desktop\iv4337Group-26\4337Group-26\Group4337\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Ivan\Downloads\Telega Desktop\iv4337Group-26\4337Group-26\Group4337\bin\Debug\EntityFramework.xml
+C:\Users\Ivan\Downloads\Telega Desktop\iv4337Group-26\4337Group-26\Group4337\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Ivan\Downloads\Telega Desktop\iv4337Group-26\4337Group-26\Group4337\obj\Debug\Group4337.csproj.AssemblyReference.cache
+C:\Users\Ivan\Downloads\Telega Desktop\iv4337Group-26\4337Group-26\Group4337\obj\Debug\Group4337.csproj.ResolveComReference.cache
+C:\Users\Ivan\Downloads\Telega Desktop\iv4337Group-26\4337Group-26\Group4337\obj\Debug\4337_Lunin.g.cs
+C:\Users\Ivan\Downloads\Telega Desktop\iv4337Group-26\4337Group-26\Group4337\obj\Debug\MainWindow.g.cs
+C:\Users\Ivan\Downloads\Telega Desktop\iv4337Group-26\4337Group-26\Group4337\obj\Debug\App.g.cs
+C:\Users\Ivan\Downloads\Telega Desktop\iv4337Group-26\4337Group-26\Group4337\obj\Debug\Group4337_Content.g.cs
+C:\Users\Ivan\Downloads\Telega Desktop\iv4337Group-26\4337Group-26\Group4337\obj\Debug\Group4337_MarkupCompile.cache
+C:\Users\Ivan\Downloads\Telega Desktop\iv4337Group-26\4337Group-26\Group4337\obj\Debug\Group4337_MarkupCompile.lref
+C:\Users\Ivan\Downloads\Telega Desktop\iv4337Group-26\4337Group-26\Group4337\obj\Debug\4337_Lunin.baml
+C:\Users\Ivan\Downloads\Telega Desktop\iv4337Group-26\4337Group-26\Group4337\obj\Debug\MainWindow.baml
+C:\Users\Ivan\Downloads\Telega Desktop\iv4337Group-26\4337Group-26\Group4337\obj\Debug\Group4337.g.resources
+C:\Users\Ivan\Downloads\Telega Desktop\iv4337Group-26\4337Group-26\Group4337\obj\Debug\Group4337.Properties.Resources.resources
+C:\Users\Ivan\Downloads\Telega Desktop\iv4337Group-26\4337Group-26\Group4337\obj\Debug\Group4337.csproj.GenerateResource.cache
+C:\Users\Ivan\Downloads\Telega Desktop\iv4337Group-26\4337Group-26\Group4337\obj\Debug\Group4337.csproj.CoreCompileInputs.cache
+C:\Users\Ivan\Downloads\Telega Desktop\iv4337Group-26\4337Group-26\Group4337\obj\Debug\Group4337.csproj.Up2Date
+C:\Users\Ivan\Downloads\Telega Desktop\iv4337Group-26\4337Group-26\Group4337\obj\Debug\Group4337.exe
+C:\Users\Ivan\Downloads\Telega Desktop\iv4337Group-26\4337Group-26\Group4337\obj\Debug\Group4337.pdb
+C:\Users\Ivan\Downloads\Telega Desktop\iv4337Group-26\4337Group-26\Group4337\bin\Debug\ru\EntityFramework.resources.dll
+C:\Users\Ivan\Downloads\Telega Desktop\iv4337Group-26\4337Group-26\Group4337\bin\Debug\ru\EntityFramework.SqlServer.resources.dll
