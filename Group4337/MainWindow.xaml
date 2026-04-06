@@ -7,7 +7,7 @@
         mc:Ignorable="d"
         Title="Инструментальные Средства Разработки Программного Обеспечения" 
         Height="700" 
-        Width="800">
+        Width="800" Closed="Window_Closed">
     <Grid>
         <Grid>
             <Grid.RowDefinitions>
@@ -47,13 +47,22 @@
                     <RowDefinition />
                     <RowDefinition />
                     <RowDefinition />
-                    <RowDefinition />
                 </Grid.RowDefinitions>
 
-                <!-- Места для добавления элементов управления -->
+                <!-- Место для элементов управления -->
 
-                <!---->
+                <StackPanel x:Name="ImportData" Grid.Row="3" 
+                            Orientation="Horizontal" 
+                            HorizontalAlignment="Center" 
+                            VerticalAlignment="Center">
 
+                    <Button Content="Информация о студенте"
+                            Click="Info_4337_Belyaeva_Click"
+                            Width="150" 
+                            Margin="5"
+                            Background="#FFB7F5FB" 
+                            BorderBrush="#FF2F369B"/>
+                </StackPanel>
             </Grid>
         </Grid>
     </Grid>
